@@ -1,0 +1,37 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+
+#navbar{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: black;
+    padding: 15px;
+}
+
+#navbar ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+#navbar a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+#navbar a:hover{
+    color: yellow;
+}
+
+.hero{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
